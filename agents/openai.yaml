@@ -1,0 +1,4 @@
+interface:
+  display_name: "Banana Pro Prompt Skill"
+  short_description: "Rewrite rough ideas into Banana Pro image prompts"
+  default_prompt: "Use $banana-pro-prompt-skill to rewrite my rough idea into a precise Banana Pro prompt."
