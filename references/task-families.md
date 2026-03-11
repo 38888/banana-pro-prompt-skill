@@ -8,12 +8,18 @@ Use this file to classify the request before writing the final prompt. Pick one 
 
 - The user wants a full scene, environment, or lifestyle image from text.
 - The output depends on believable space, atmosphere, lighting, and staging.
+- The user wants a realistic building or architectural subject rendered as the main subject.
 
 **Common triggers**
 
 - "生成一个场景"
 - "拍成真实照片"
 - "做成主题公园/室内/街头/房间/电影场景"
+- "白底建筑"
+- "只要建筑主体"
+- "古代客栈白底图"
+- "建筑立面展示"
+- "单体建筑真实渲染"
 
 **What to lock**
 
@@ -22,6 +28,35 @@ Use this file to classify the request before writing the final prompt. Pick one 
 - Time of day or weather
 - Camera angle and framing
 - Realism level
+
+### 子分支：孤立建筑主体
+
+Use this branch when:
+
+- The user wants a real-looking single building on white or near-white background.
+- The user explicitly says only the building itself, no surrounding environment, no street scene, or no extra objects.
+- The user wants architectural realism rather than product-shot toy or model behavior.
+
+What to lock:
+
+- Building type and architectural identity
+- Era or regional cues
+- Degree and type of weathering
+- Front elevation, three-quarter, or facade presentation
+- White-background cleanliness and whether soft shadow is allowed
+
+Do not default to:
+
+- street scene
+- courtyard props
+- sky or weather storytelling
+- multiple buildings
+- product-display language
+
+Boundary with `产品化/周边化/材质化/展示图`:
+
+- Stay in this branch for real buildings, facade studies, and isolated architectural subjects.
+- Switch to `产品化/周边化/材质化/展示图` only when the user clearly wants model, maquette, toy, packaging, merch, or product-shot behavior.
 
 **Typical build**
 
@@ -33,12 +68,24 @@ Use this file to classify the request before writing the final prompt. Pick one 
 - 光照与氛围
 - 质量参数
 
+For `孤立建筑主体`, adapt the build to:
+
+- 任务目标
+- 主体与建筑特征
+- 保留项与白底约束
+- 风格与材质
+- 构图与镜头
+- 光照与氛围
+- 质量参数
+- 禁止项
+
 **README patterns**
 
 - 人物分身术
 - 自定义主题公园
 - 超级英雄室内设计
 - 对童年的自己治疗
+- 真实古代客栈白底主体图
 
 ## 2. 参考图编辑/身份保留/多角色扩展
 

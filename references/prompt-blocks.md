@@ -65,6 +65,8 @@ Include:
 
 Prefer concrete scene nouns over abstract mood words.
 
+For `写实/场景构建 > 孤立建筑主体`, this block may be reduced to a minimal presentation statement or skipped entirely. Do not invent places, weather, or background props when the user wants only the building on white background.
+
 ## 5. 风格与材质
 
 Describe the rendering language and material behavior.
@@ -81,6 +83,11 @@ Describe the rendering language and material behavior.
 
 For material-heavy requests, specify reflection, refraction, translucency, softness, seams, gloss, or matte finish.
 
+For isolated realistic buildings, convert broad mood words into physical architectural detail. Example mapping:
+
+- `沧桑感` -> 老旧木梁、风化木板、褪色漆面、旧瓦、磨损石基、岁月痕迹
+- `古朴` -> 传统木构、朴素立面、手工纹理、自然磨损
+
 ## 6. 构图与镜头
 
 Lock the framing when composition is important.
@@ -92,6 +99,15 @@ Include any of:
 - Close-up, full body, centered composition
 - Lens feel such as fisheye, 50mm, surveillance angle
 - Layering and occlusion rules
+
+For isolated building renders, common useful phrases include:
+
+- front elevation
+- centered composition
+- full building silhouette
+- isolated subject
+- minimal ground contact
+- soft shadow only
 
 ## 7. 光照与氛围
 
@@ -152,6 +168,15 @@ Use hard rules when the task is fragile.
 - 不要把整套 PPT 合并成一张图。
 - 所有图层必须完整落在透明底板内。
 
+For white-background isolated buildings, useful hard constraints include:
+
+- 纯白或近纯白背景
+- 不要街道背景、院落、天空叙事
+- 不要树木、人物、车辆、杂物
+- 不要多建筑群
+- 不要模型、手办或玩具质感
+- 主体完整呈现
+
 ## Mode-Specific Guidance
 
 ## 结构化重写
@@ -192,3 +217,7 @@ State the audience and teaching goal before visual style.
 ## For product or material renders
 
 Describe physical behavior, not just color.
+
+## For isolated realistic buildings
+
+Prioritize architectural identity, facade detail, weathering, and background cleanliness over environment storytelling.
